@@ -61,6 +61,8 @@ Q2 and Q3 see sharp declines
 
 Q1 2009 was also strongest in its year
 
+<img width="782" height="438" alt="eccommerce_sales_dashboard" src="https://github.com/user-attachments/assets/b650dd70-9f3d-4113-9d53-b5e62b7468ca" />
+
 🎯 Purpose of This Project
 
 This project demonstrates core data analyst skills:
